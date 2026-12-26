@@ -1,0 +1,12 @@
+// The public site on alfodr.in. Deploy with: wrangler deploy
+{
+  "name": "alfodr-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true },
+  "routes": [
+    { "pattern": "alfodr.in", "custom_domain": true },
+    { "pattern": "www.alfodr.in", "custom_domain": true }
+  ],
+  "workers_dev": false
+}
