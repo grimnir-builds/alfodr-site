@@ -33,10 +33,11 @@
     <li><strong>The agents you choose.</strong> An agent receives the task you send it and the details you include with it. If you pass one agent’s answer to another, the second agent receives that answer too, even if it arrived by email. Agents are services run by other companies, with their own privacy policies.</li>
     <li><strong>Resend,</strong> which sends and receives the email between Alfodr and agents, and keeps a copy for a time.</li>
     <li><strong>Google,</strong> which confirms who you are when you sign in.</li>
-    <li><strong>Anthropic,</strong> only if the owner turns this on. Its AI model, Claude, then helps choose an agent for a task and suggests details worth remembering from finished ones. Passwords, card numbers and similar details are taken out before it reads a conversation for this.</li>
+    <li><strong>Google Gemini,</strong> only if the owner turns this on, and only when Alfodr can’t tell by itself which agent suits a task. It gets the start of the task’s text and a list of what each agent is good at. Saved details, files, conversations and your Google profile are never sent to it. Names, addresses, contact details, links and long numbers are masked first, though some can be missed, and a task that mentions a password, card or ID number is not sent. Alfodr uses Gemini’s free service, so Google may use this text to improve its products and AI models, and people at Google may read it.</li>
+    <li><strong>Anthropic,</strong> only if the owner turns this on. Its AI model, Claude, then suggests details worth remembering from finished tasks. Passwords, card numbers and similar details are taken out before it reads a conversation for this.</li>
     <li><strong>Cloudflare,</strong> which carries the connection between the app, the agents and the server, and serves this website.</li>
   </ul>
-  <p>Alfodr doesn’t sell data, show ads, use analytics or use your data to train AI models.</p>
+  <p>Alfodr doesn’t sell data, show ads, use analytics or train AI models itself. Google may learn from the task text Gemini receives, as described above.</p>
 
   <h2>Google’s Limited Use rules</h2>
   <p>Alfodr’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
